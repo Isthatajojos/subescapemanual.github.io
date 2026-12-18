@@ -142,6 +142,9 @@
       font-style:normal;
       text-decoration:underline;
    }
+   .table, th, td{
+      border:1px solid black;
+   }
     @media(max-width: 600px) {
         body {
             padding: 10px;
@@ -206,7 +209,10 @@
         correct edition of this document before proceeding.
         This verion of the document is for game version: 0.1.
     </div>
-
+    <div class="footer">
+        <span>Field Manual — Edition 01</span>
+        <span>Page 01 of 12</span>
+    </div>
     <div class="divider"></div>
 
     <p class="section-number">SECTION 02 — INFORMATION ABOUT THE SUBMARINE</p>
@@ -253,7 +259,10 @@
             Keep this document available for future reference.
         </p>
     </div>
-
+    <div class="footer">
+        <span>Field Manual — Edition 01</span>
+        <span>Page 02 of 12</span>
+    </div>
     <div class="divider"></div>
 
     <p class="section-number">SECTION 03 — Modules</p>
@@ -308,27 +317,42 @@
    </tbody>
 </table>
 
+    <div class="footer">
+        <span>Field Manual — Edition 01</span>
+        <span>Page 03 of 12</span>
+    </div>
    <div class="divider"></div>
 
    <h2>On The Subject Of Piano Keys</h2>
 
    <p>
-      The Escapee is presented with one octave of a piano 
+      The escapee is presented with one octave of a piano 
       and must press the keys in the correct order in order to 
-      disarm the module.
+      supply power.
 
       The order that the piano keys need to be pressed are based 
       on the symbols that apear above the module. Each symbol
       correlates to three keys that need to be pressed, totaling
-      nine keys that must be pressed in order to disarm the module
+      nine keys that must be pressed in order to supply power.
 
       Pressing the wrong key won't reset your progress.
    </p>
    
-    <div class="footer">
-        <span>Field Manual — Edition 01</span>
-        <span>Page 01 of 12</span>
-    </div>
+   <table style="width:100%">
+      <tr>
+         <th>Symbol</th>
+         <th>Keys</th>
+      </tr>
+      <tr>
+         <td>Sharp</td>
+         <td>Flat</td>
+      </tr>
+      <tr>
+         <td>A, A#, C</td>
+         <td>G, G#, F</td>
+      </tr>
+      
+
 
 </div>
 
