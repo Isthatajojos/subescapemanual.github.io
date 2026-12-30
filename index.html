@@ -27,7 +27,22 @@
         background: #f4f1e8;
         box-shadow: 0 5px 30px rgba(0,0,0,0.4);
         position: relative;
+        overflow: hidden;
     }
+   @media print{
+      body{
+         background: white;
+         padding:0;
+      }
+      .manual
+      {
+         margin:0;
+         box-shadow:none;
+         page-break-after:always;
+         break-after:page;
+      }
+   }
+   
 
     .top-header {
         display: flex;
@@ -386,7 +401,9 @@
          Piano Key Refrence Guide:
          <img src="https://thumbs.dreamstime.com/b/piano-octave-keys-notes-named-13966166.jpg" width="350" height="350">
       </p>
-   <div class="divider">
+   <div class="divider"></div>
+</div>
+   <div class="manual">
       <h2>On The Subject Of Sea Shells</h2>
       <p>
          She Sells Sea Shells On The Sea Shore. Use the clues and hints 
